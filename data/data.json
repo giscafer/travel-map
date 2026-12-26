@@ -427,9 +427,24 @@
       "city": "杭州市",
       "times": "1",
       "date": "2026/11/21～22",
-      "remark": "周末两日游，去了西湖、雷峰塔、吴山广场、浙江大学",
+      "imgs": [
+        "hangzhou/westlake_lotus.jpg",
+        "hangzhou/leifeng.jpg",
+        "hangzhou/zhejiang_university.jpg"
+      ],
+      "remark": "周末两日游，去了西湖、雷峰塔、吴山广场、浙江大学、灵隐寺",
       "longitude": "120.205234",
       "latitude": "30.248963"
+    },
+    {
+      "country": "中国",
+      "city": "杭州灵隐寺",
+      "times": "1",
+      "date": "2026/11/21～22",
+      "imgs": ["hangzhou/lingyin.jpg"],
+      "remark": "灵隐寺山门，古树掩映下的香火很旺",
+      "longitude": "120.096667",
+      "latitude": "30.242778"
     },
     {
       "country": "中国",
